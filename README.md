@@ -40,7 +40,12 @@ Our Application is safe for users of all age groups. We do not knowingly collect
 ## 7. Changes to This Policy
 We may update this Privacy Policy periodically to reflect changes in our features. We will notify you of any changes by updating the "Last Updated" date at the top of this page.
 
-## 8. Contact Us
+## 8. Third-Party Licenses & Attributions
+This application uses assets and icons from third-party sources. We gratefully acknowledge the following designers and platforms:
+
+* **Icons:** Some icons used in this app are made by Freepik, Pixel perfect, and various authors from [www.flaticon.com](https://www.flaticon.com).
+
+## 9. Contact Us
 For any questions regarding this Privacy Policy or the Application’s practices, please contact us at:
 
 **Email:** contact.axnovaxxdevcenter@gmail.com
