@@ -1,6 +1,6 @@
 # Privacy Policy for Money Tracker Pro
 
-**Last Updated: February 03, 2026**
+**Last Updated: May 11, 2026**
 
 Welcome to **Money Tracker Pro**. We are committed to maintaining the highest standards of user privacy. This Privacy Policy describes how our mobile application handles data to ensure a secure and private experience for our users.
 
@@ -21,7 +21,9 @@ To provide features like saving accounts and transaction history, the Applicatio
 The Application requests minimal permissions to function effectively:
 
 * **Storage Permission:** This permission (Read/Write External Storage) is requested only if you use the "Export as PDF" or "Backup Data" feature. This allows the app to save the generated financial reports or backup files to your device's storage.
+* **Billing Permission:** Used exclusively to process voluntary in-app contributions (e.g., "Support Developer") securely through the Google Play Billing system.
 * **Network Access:** While the core features are fully offline, network access is used only for:
+    * Processing voluntary in-app purchases via Google Play.
     * Sending feedback or support emails via your default email client.
     * Redirecting to our other apps or privacy policy page (if applicable).
 
@@ -30,6 +32,7 @@ We prioritize a clean, tracking-free experience:
 
 * **No Analytics:** We do not use third-party analytics tools (like Google Analytics or Firebase) to track user behavior or usage patterns.
 * **No Advertising:** This application does not include advertising SDKs that collect data for user profiling or targeting.
+* **In-App Purchases:** We offer voluntary in-app purchases to support the developer. All payment processing is handled securely by **Google Play Billing**. We do not collect, process, or have access to your credit card information, bank details, or payment credentials. Please refer to Google's Privacy Policy for information on how they handle your payment data.
 
 ## 5. Data Security
 We implement standard Android security measures to protect your locally stored information. Since the data resides entirely on your phone, the security of your data also depends on your device's security settings (e.g., Screen Lock, Biometrics).
